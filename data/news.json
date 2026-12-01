@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T11:41:05.710180+00:00",
+  "generated_at": "2026-12-01T02:12:44.892501+00:00",
   "items": [
     {
       "title": "Clause de non démarchage de clientèle ou clause de non-concurrence ?",
@@ -126,6 +126,65 @@
       "topics": [
         "Rupture"
       ]
+    },
+    {
+      "title": "Activité partielle 2027 : indemnité maximale de 33,78 €",
+      "url": "https://www.legisocial.fr/reperes-sociaux/activite-partielle-2027-indemnite-maximale-3378.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "33,78 € par heure chômée : tel est le plafond de l’indemnité d’activité partielle de droit commun calculé avec un SMIC horaire de 12,51 €. Le salarié perçoit 60 % de sa rémunération brute de référence et l’employeur reçoit une allocation de 36 %. En APLD, ces taux sont respectivement de 70 % et 60 %. Les planchers des allocations versées aux employeurs sont de 8,57 € en droit commun et de 9,52 € en APLD.",
+      "publishedAt": "2026-11-30T05:00:00+00:00",
+      "discoveredAt": "2026-12-01T02:12:37.210667+00:00",
+      "topics": [
+        "SMIC",
+        "Rémunération"
+      ]
+    },
+    {
+      "title": "Calendrier DSN 2027 : dates limites de dépôt du 5 et du 15",
+      "url": "https://www.legisocial.fr/reperes-sociaux/calendrier-dsn-2027-dates-limites-depot-5-15.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "En 2027, la DSN doit être déposée chaque mois, en principe le 5 ou le 15 du mois suivant la période d’emploi. Retrouvez les dates limites de janvier à décembre selon l’effectif et la date de paie. Plusieurs échéances sont reportées en raison d’un week-end ou d’un jour férié : celle du 15 mai est notamment fixée au mardi 18 mai 2027.",
+      "publishedAt": "2026-11-30T05:00:00+00:00",
+      "discoveredAt": "2026-12-01T02:12:37.211511+00:00",
+      "topics": [
+        "DSN",
+        "Rémunération"
+      ]
+    },
+    {
+      "title": "Réductions de cotisations selon l’effectif en 2027 : seuils de 11, 20 et 50 salariés",
+      "url": "https://www.legisocial.fr/reperes-sociaux/reductions-cotisations-effectif-2027-seuils-11-20-50-salaries.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "11, 20 et 50 salariés : ces seuils modifient plusieurs règles de cotisations en 2027. Le montant de la déduction patronale sur les heures supplémentaires dépend notamment du seuil de 20 salariés, tandis que le coefficient maximal de la RGDU varie à partir de 50 salariés. Retrouvez également les taux de FNAL et de formation professionnelle, le versement mobilité et les coefficients de la contribution liée à l’obligation d’emploi.",
+      "publishedAt": "2026-11-30T05:00:00+00:00",
+      "discoveredAt": "2026-12-01T02:12:37.211701+00:00",
+      "topics": [
+        "RGDU",
+        "Cotisations"
+      ]
+    },
+    {
+      "title": "Seuils d’effectif des entreprises en 2027",
+      "url": "https://www.legisocial.fr/reperes-sociaux/seuils-effectif-entreprises-2027.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "11, 20, 50, 150 et 250 salariés : ces seuils déterminent plusieurs obligations des entreprises en 2027. Ils interviennent notamment dans la transmission de l’attestation employeur, la tarification des accidents du travail, l’emploi des travailleurs handicapés et la contribution supplémentaire à l’apprentissage. Leur application dépend aussi de la méthode de calcul de l’effectif et, selon l’obligation, de la durée pendant laquelle le seuil est atteint.",
+      "publishedAt": "2026-11-30T05:00:00+00:00",
+      "discoveredAt": "2026-12-01T02:12:37.212068+00:00",
+      "topics": []
+    },
+    {
+      "title": "Décompte des effectifs 2027 : moyenne des effectifs mensuels",
+      "url": "https://www.legisocial.fr/reperes-sociaux/decompte-effectifs-2027-moyenne-effectifs-mensuels.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "En 2027, l’effectif Sécurité sociale est calculé à partir de la moyenne des effectifs mensuels de 2026, tous établissements confondus. Les mois sans salarié sont écartés du calcul. Les salariés à temps partiel et ceux employés une partie du mois sont comptés au prorata, tandis que certains contrats sont exclus. Retrouvez la formule, un exemple chiffré et les règles particulières applicables à la tarification AT/MP.",
+      "publishedAt": "2026-11-30T05:00:00+00:00",
+      "discoveredAt": "2026-12-01T02:12:37.212265+00:00",
+      "topics": []
     },
     {
       "title": "Elu local : le label « employeur partenaire de la démocratie locale »",
@@ -6825,6 +6884,10 @@
     },
     {
       "source": "URSSAF",
+      "error": "Remote end closed connection without response"
+    },
+    {
+      "source": "Service-Public Pro",
       "error": "Remote end closed connection without response"
     },
     {
