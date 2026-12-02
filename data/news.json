@@ -1,6 +1,64 @@
 {
-  "generated_at": "2026-12-01T19:23:46.358385+00:00",
+  "generated_at": "2026-12-02T16:11:32.613038+00:00",
   "items": [
+    {
+      "title": "2 décembre 13h00 Prélèvement à la source des contrats courts en taux neutre : montant de l'abattement d'1/2 SMIC au 1er décembre 2026 Fiscal Paye Autres sources Prélèvement à la source",
+      "url": "https://www.revue-fiduciaire.com/actualite/article/prelevement-a-la-source-des-contrats-courts-en-taux-neutre-montant-de-l-abattement-d-1-2-smic-au-1er-decembre-2026-b9d6eaf0-09b4-4647-b9ac-554f0ad4afad",
+      "source": "RF Paye",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "La revalorisation du SMIC au 1er décembre 2026 entraîne également celle de l’abattement d'1/2 SMIC net imposable applicable à",
+      "publishedAt": "2026-12-02T12:00:00+00:00",
+      "discoveredAt": "2026-12-02T16:11:29.763143+00:00",
+      "topics": [
+        "SMIC",
+        "PAS"
+      ]
+    },
+    {
+      "title": "2 décembre 11h00 Rémunération du gérant de SARL : attention au formalisme ! Vie des affaires Jurisprudence",
+      "url": "https://www.revue-fiduciaire.com/actualite/article/remuneration-du-gerant-de-sarl-attention-au-formalisme",
+      "source": "RF Paye",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Le procès-verbal d'une assemblée générale octroyant une prime au gérant doit respecter le formalisme requis par le code de commerce. Sa",
+      "publishedAt": "2026-12-02T10:00:00+00:00",
+      "discoveredAt": "2026-12-02T16:11:31.808894+00:00",
+      "topics": [
+        "Rémunération"
+      ]
+    },
+    {
+      "title": "Intelligence artificielle et ressources humaines : opportunités, risques et cadre juridique pour les employeurs",
+      "url": "https://www.legisocial.fr/actualites-sociales/8258-intelligence-artificielle-ressources-humaines-opportunites-risques-cadre-juridique-employeurs.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "L’intelligence artificielle (IA) s’impose progressivement comme un outil incontournable de gestion des ressources humaines. Longtemps cantonnée à des fonctions d’automatisation simples, elle intervient désormais dans de nombreux processus RH : recrutement, gestion des compétences, formation, évaluation de la performance ou encore organisation du travail. Les promesses de gains de temps, de productivité et d’amélioration de la prise de décision expliquent cet engouement croissant.",
+      "publishedAt": "2026-12-02T05:00:00+00:00",
+      "discoveredAt": "2026-12-02T16:11:24.807544+00:00",
+      "topics": []
+    },
+    {
+      "title": "Inondations dans le Nord et le Pas-de-Calais : les mesures d’urgence de l’Urssaf et du CPSTI",
+      "url": "https://www.legisocial.fr/actualites-sociales/8271-inondations-nord-calais-mesures-urgence-urssaf-cpsti.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Après les inondations dans le Nord et le Pas-de-Calais, l’Urssaf prévoit une tolérance pour certains retards déclaratifs et permet aux professionnels touchés de demander un délai de paiement. Les indépendants peuvent également solliciter une aide d’urgence du CPSTI pouvant atteindre 2 000 €.",
+      "publishedAt": "2026-12-02T05:00:00+00:00",
+      "discoveredAt": "2026-12-02T16:11:24.807698+00:00",
+      "topics": [
+        "Cotisations",
+        "Rémunération"
+      ]
+    },
+    {
+      "title": "Le harcèlement moral peut être reconnu même si le salarié n’est pas directement visé",
+      "url": "https://www.legisocial.fr/actualites-sociales/8266-harcelement-moral-reconnu-salarie-n-directement-vise.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Dans le prolongement de sa jurisprudence sur le harcèlement d'ambiance ou le harcèlement institutionnel, la Cour de cassation considère que le harcèlement moral peut être reconnu même si le salarié n’est pas directement visé.",
+      "publishedAt": "2026-12-02T05:00:00+00:00",
+      "discoveredAt": "2026-12-02T16:11:24.807834+00:00",
+      "topics": []
+    },
     {
       "title": "1 décembre 16h39 Frais professionnels : valeurs 2027 des limites d'exonération des allocations forfaitaires Paye Autres sources",
       "url": "https://www.revue-fiduciaire.com/actualite/article/frais-professionnels-valeurs-2027-des-limites-d-exoneration-des-allocations-forfaitaires",
