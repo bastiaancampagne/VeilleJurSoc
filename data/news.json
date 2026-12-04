@@ -1,6 +1,30 @@
 {
-  "generated_at": "2026-12-04T09:44:40.614506+00:00",
+  "generated_at": "2026-12-04T19:08:46.012290+00:00",
   "items": [
+    {
+      "title": "Augmentation du Smic : quel impact pour les entreprises ?",
+      "url": "https://entreprendre.service-public.gouv.fr/actualites/A19175",
+      "source": "Service-Public Pro",
+      "sourceKind": "OFFICIEL",
+      "summary": "Le 1^er décembre dernier, soit un mois avant sa revalorisation annuelle automatique, le Smic a augmenté de 1,6 %. Quels sont les impacts de cette augmentation pour les entreprises ? Service Public fait le point.",
+      "publishedAt": null,
+      "discoveredAt": "2026-12-04T19:07:40.524411+00:00",
+      "topics": [
+        "SMIC"
+      ]
+    },
+    {
+      "title": "4 décembre 16h59 Un salarié qui négocie une rupture conventionnelle ne peut pas s'approprier des courriels stratégiques dans la perspective d'un contentieux éventuel Social Jurisprudence",
+      "url": "https://www.revue-fiduciaire.com/actualite/article/un-salarie-qui-negocie-une-rupture-conventionnelle-ne-peut-pas-s-approprier-des-courriels-strategiques-dans-la-perspective-d-un-contentieux-eventuel",
+      "source": "RF Paye",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Un salarié ne peut s’approprier des documents appartenant à l’entreprise que lorsque cela est strictement nécessaire à l’exercice",
+      "publishedAt": "2026-12-04T15:59:41+00:00",
+      "discoveredAt": "2026-12-04T19:08:40.128962+00:00",
+      "topics": [
+        "Rupture"
+      ]
+    },
     {
       "title": "4 décembre 08h30 Stages en entreprise : en 2027, pas de changement pour la gratification minimale et le seuil de franchise de cotisations Paye Autres sources",
       "url": "https://www.revue-fiduciaire.com/actualite/article/stages-en-entreprise-en-2027-pas-de-changement-pour-la-gratification-minimale-et-le-seuil-de-franchise-de-cotisations",
@@ -61,6 +85,78 @@
       "publishedAt": "2026-12-04T05:00:00+00:00",
       "discoveredAt": "2026-12-04T09:44:34.736603+00:00",
       "topics": []
+    },
+    {
+      "title": "Travail de valeur égale : les nouveaux critères du projet de loi",
+      "url": "https://www.legisocial.fr/pilotage-rh/definition-travail-egale-nouveaux-criteres.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "À travail égal, salaire égal : le projet de loi sur la transparence salariale élargit la définition du travail de valeur égale de l'article L 3221-4 du Code du travail. Il ajoute les compétences non techniques et les conditions de travail aux critères existants, et ouvre la liste à tout critère objectif non fondé sur le sexe.",
+      "publishedAt": "2026-12-04T05:00:00+00:00",
+      "discoveredAt": "2026-12-04T19:08:34.817974+00:00",
+      "topics": [
+        "Rémunération"
+      ]
+    },
+    {
+      "title": "Définition de la rémunération : les éléments à prendre en compte",
+      "url": "https://www.legisocial.fr/pilotage-rh/elements-remuneration-prendre-compte.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "La directive adopte une définition large de la rémunération, incluant non seulement le salaire de base, mais aussi les éléments complémentaires et variables versés en contrepartie du travail. Le projet de loi renvoie à un futur décret la détermination des éléments à intégrer dans les indicateurs d’égalité salariale, ce qui impose aux entreprises de recenser dès à présent l’ensemble des composantes de rémunération.",
+      "publishedAt": "2026-12-04T05:00:00+00:00",
+      "discoveredAt": "2026-12-04T19:08:34.818139+00:00",
+      "topics": [
+        "Rémunération"
+      ]
+    },
+    {
+      "title": "Critères sexistes et discrimination salariale : comment les éliminer",
+      "url": "https://www.legisocial.fr/pilotage-rh/comment-eliminer-criteres-sexistes.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "La directive impose que les rémunérations reposent sur des critères objectifs et non sexistes, afin d’exclure toute discrimination directe ou indirecte. Dans cette perspective, les entreprises doivent vérifier leurs politiques salariales, leurs primes et leurs pratiques de gestion des carrières pour s’assurer que les écarts de rémunération sont justifiés par des critères neutres et pertinents.",
+      "publishedAt": "2026-12-04T05:00:00+00:00",
+      "discoveredAt": "2026-12-04T19:08:34.818264+00:00",
+      "topics": [
+        "Rémunération"
+      ]
+    },
+    {
+      "title": "Comment mener une évaluation conjointe des rémunérations avec les représentants du personnel ?",
+      "url": "https://www.legisocial.fr/pilotage-rh/comment-mener-evaluation-conjointe-remunerations-representants-personnel.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "L'évaluation conjointe des rémunérations est une analyse des écarts de salaire femmes-hommes menée par l'employeur avec les représentants du personnel. Elle s'impose lorsqu'un écart d'au moins 5 % dans une catégorie de salariés n'est ni justifié ni corrigé dans les 6 mois (article 10 de la directive 2023/970). Elle aboutit à un rapport, puis à un accord collectif ou un plan d'action transmis à l'administration.",
+      "publishedAt": "2026-12-04T05:00:00+00:00",
+      "discoveredAt": "2026-12-04T19:08:34.818493+00:00",
+      "topics": [
+        "Rémunération"
+      ]
+    },
+    {
+      "title": "Comment catégoriser les postes sans biais de genre ?",
+      "url": "https://www.legisocial.fr/pilotage-rh/comment-categoriser-postes-biais-genre.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Le projet de loi impose aux employeurs de regrouper les salariés exerçant un travail de valeur égale au sein de catégories comparables. Cette catégorisation devient un élément central du dispositif, puisqu’elle servira de base aux obligations d’information, au calcul des indicateurs d’écart de rémunération et à la justification des différences salariales.",
+      "publishedAt": "2026-12-04T05:00:00+00:00",
+      "discoveredAt": "2026-12-04T19:08:34.818605+00:00",
+      "topics": [
+        "Rémunération"
+      ]
+    },
+    {
+      "title": "Nouvel index égalité : les 7 indicateurs d'écart de rémunération",
+      "url": "https://www.legisocial.fr/pilotage-rh/nouvel-index-egalite-7-indicateurs-ecart-remuneration.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Le projet de loi remplace l’index de l’égalité professionnelle par de nouveaux indicateurs de rémunération déclarés chaque année par les entreprises d’au moins 50 salariés. L’indicateur principal mesurera désormais les écarts de salaire entre femmes et hommes effectuant un travail égal ou de valeur égale, ce qui suppose une analyse individualisée et non plus un calcul automatisé.",
+      "publishedAt": "2026-12-04T05:00:00+00:00",
+      "discoveredAt": "2026-12-04T19:08:34.819025+00:00",
+      "topics": [
+        "Rémunération"
+      ]
     },
     {
       "title": "3 décembre 14h30 Bons d’achat et cadeaux octroyés par le CSE ou l’employeur : limites d'exonération pour 2027 Social Paye Journal officiel",
