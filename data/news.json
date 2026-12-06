@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T19:19:05.406617+00:00",
+  "generated_at": "2026-12-06T01:05:11.691702+00:00",
   "items": [
     {
       "title": "Augmentation du Smic : quel impact pour les entreprises ?",
@@ -7295,6 +7295,10 @@
     {
       "source": "URSSAF",
       "error": "Remote end closed connection without response"
+    },
+    {
+      "source": "Service-Public Pro",
+      "error": "<urlopen error timed out>"
     },
     {
       "source": "Assurance Maladie",
