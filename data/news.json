@@ -1,6 +1,38 @@
 {
-  "generated_at": "2026-12-09T05:51:57.185234+00:00",
+  "generated_at": "2026-12-09T21:07:14.351068+00:00",
   "items": [
+    {
+      "title": "9 décembre 16h13 PLFSS 2027 : le gouvernement entame sa série de recours à l'article 49 al. 3 de la Constitution Social Paye Autres sources LFSS 2027",
+      "url": "https://www.revue-fiduciaire.com/actualite/article/plfss-2027-le-gouvernement-entame-sa-serie-de-recours-a-l-article-49-al-3-de-la-constitution",
+      "source": "RF Paye",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Le Premier ministre Sébastien Lecornu a engagé la responsabilité du gouvernement sur l’article liminaire du projet de loi de",
+      "publishedAt": "2026-12-09T15:13:34+00:00",
+      "discoveredAt": "2026-12-09T21:07:07.779832+00:00",
+      "topics": []
+    },
+    {
+      "title": "9 décembre 13h03 Un projet de décret prévoit de reconduire l’aide exceptionnelle à l'embauche d'apprentis Social Paye Projet de texte",
+      "url": "https://www.revue-fiduciaire.com/actualite/article/un-projet-de-decret-prevoit-de-reconduire-l-aide-exceptionnelle-a-l-embauche-d-apprentis",
+      "source": "RF Paye",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "En mars de cette année, l'aide exceptionnelle à l'embauche d'apprentis a été réactivée selon certaines nouvelles modalités pour les",
+      "publishedAt": "2026-12-09T12:03:04+00:00",
+      "discoveredAt": "2026-12-09T21:07:10.168891+00:00",
+      "topics": []
+    },
+    {
+      "title": "9 décembre 11h32 IJSS maladie et subrogation de l’employeur : la CPAM peut-elle récupérer un indu auprès de l’assuré qui a manqué à ses obligations ? Paye Jurisprudence",
+      "url": "https://www.revue-fiduciaire.com/actualite/article/ijss-maladie-et-subrogation-de-l-employeur-la-cpam-peut-elle-recuperer-un-indu-aupres-de-l-assure-qui-a-manque-a-ses-obligations",
+      "source": "RF Paye",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Dans un arrêt du 3 décembre 2026, la Cour de cassation estime que lorsqu’un assuré en arrêt de travail pour maladie a manqué à",
+      "publishedAt": "2026-12-09T10:32:10+00:00",
+      "discoveredAt": "2026-12-09T21:07:13.016702+00:00",
+      "topics": [
+        "IJSS"
+      ]
+    },
     {
       "title": "Inaptitude du salarié : reclassement et licenciement",
       "url": "https://www.legisocial.fr/actualites-sociales/8249-inaptitude-salarie-reclassement-licenciement.html",
@@ -7436,6 +7468,10 @@
     {
       "source": "URSSAF",
       "error": "Remote end closed connection without response"
+    },
+    {
+      "source": "Ministère du Travail",
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "source": "Assurance Maladie",
