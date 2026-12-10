@@ -1,6 +1,64 @@
 {
-  "generated_at": "2026-12-09T21:07:14.351068+00:00",
+  "generated_at": "2026-12-10T09:43:54.977229+00:00",
   "items": [
+    {
+      "title": "10 décembre 09h00 Rappel : les codes APE changent au 1er janvier 2027, êtes-vous prêt ? Vie des affaires Paye",
+      "url": "https://www.revue-fiduciaire.com/actualite/article/rappel-les-codes-ape-changent-au-1er-janvier-2027-etes-vous-pret",
+      "source": "RF Paye",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Les codes APE (activité principale exercée) changeront le 1er janvier 2027. Nous vous rappelons que vous pouvez consulter en ligne votre",
+      "publishedAt": "2026-12-10T08:00:00+00:00",
+      "discoveredAt": "2026-12-10T09:43:49.479693+00:00",
+      "topics": []
+    },
+    {
+      "title": "Action en justice du salarié suivie d’un licenciement : pas de précipitation dans l’engagement de la procédure",
+      "url": "https://www.editions-tissot.fr/actualite/droit-du-travail/action-en-justice-du-salarie-suivie-dun-licenciement-pas-de-precipitation-dans-lengagement-de-la-procedure",
+      "source": "Éditions Tissot",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "",
+      "publishedAt": "2026-12-10T08:00:00+00:00",
+      "discoveredAt": "2026-12-10T09:43:54.928999+00:00",
+      "topics": [
+        "Rupture"
+      ]
+    },
+    {
+      "title": "Ai-je le droit de supprimer une prime résultant d'un usage d'entreprise ?",
+      "url": "https://www.editions-tissot.fr/actualite/droit-du-travail/ai-je-le-droit-de-supprimer-une-prime-resultant-d-un-usage-d-entreprise",
+      "source": "Éditions Tissot",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "",
+      "publishedAt": "2026-12-10T05:42:00+00:00",
+      "discoveredAt": "2026-12-10T09:43:54.929092+00:00",
+      "topics": [
+        "Rémunération"
+      ]
+    },
+    {
+      "title": "Fermeture de l’entreprise pendant les fêtes de fin d’année : comment gérer les congés ?",
+      "url": "https://www.legisocial.fr/actualites-sociales/7619-fermeture-entreprise-fetes-fin-annee-comment-gerer-conges.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Si l’employeur décide de fermer l’établissement pendant les fêtes de fin d'année, les salariés doivent obligatoirement poser leurs congés payés.",
+      "publishedAt": "2026-12-10T05:00:00+00:00",
+      "discoveredAt": "2026-12-10T09:43:45.649660+00:00",
+      "topics": [
+        "Congés"
+      ]
+    },
+    {
+      "title": "Compte professionnel de prévention : les expositions 2026 à déclarer en DSN en janvier 2027",
+      "url": "https://www.legisocial.fr/actualites-sociales/8281-compte-professionnel-prevention-expositions-2026-declarer-dsn-janvier-2027.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Les expositions aux facteurs de risque du C2P constatées en 2026 sont à déclarer dans la DSN de décembre, à échéance du 5 ou du 15 janvier 2027 pour les contrats toujours en cours. Les départs en cours d’année suivent un calendrier distinct.",
+      "publishedAt": "2026-12-10T05:00:00+00:00",
+      "discoveredAt": "2026-12-10T09:43:45.649797+00:00",
+      "topics": [
+        "DSN"
+      ]
+    },
     {
       "title": "9 décembre 16h13 PLFSS 2027 : le gouvernement entame sa série de recours à l'article 49 al. 3 de la Constitution Social Paye Autres sources LFSS 2027",
       "url": "https://www.revue-fiduciaire.com/actualite/article/plfss-2027-le-gouvernement-entame-sa-serie-de-recours-a-l-article-49-al-3-de-la-constitution",
@@ -7468,10 +7526,6 @@
     {
       "source": "URSSAF",
       "error": "Remote end closed connection without response"
-    },
-    {
-      "source": "Ministère du Travail",
-      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "source": "Assurance Maladie",
