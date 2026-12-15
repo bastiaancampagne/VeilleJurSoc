@@ -1,6 +1,90 @@
 {
-  "generated_at": "2026-12-14T08:00:04.314883+00:00",
+  "generated_at": "2026-12-15T05:15:02.253961+00:00",
   "items": [
+    {
+      "title": "Géolocalisation des salariés : un outil de contrôle strictement encadré",
+      "url": "https://www.legisocial.fr/actualites-sociales/8250-geolocalisation-salaries-outil-controle-strictement-encadre.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "La géolocalisation des véhicules professionnels constitue aujourd’hui un outil largement utilisé par les entreprises pour organiser les déplacements de leurs salariés, sécuriser les véhicules ou contrôler certaines prestations. Toutefois, en raison de l’atteinte qu’elle porte à la vie privée et aux libertés individuelles, sa mise en œuvre est soumise à des conditions particulièrement strictes.",
+      "publishedAt": "2026-12-15T05:00:00+00:00",
+      "discoveredAt": "2026-12-15T05:14:54.716305+00:00",
+      "topics": []
+    },
+    {
+      "title": "La Cour de cassation annule les conventions collectives du Bâtiment du 14 décembre 2020 !",
+      "url": "https://www.legisocial.fr/actualites-sociales/8290-cour-cassation-annule-conventions-collectives-batiment-14-decembre-2020.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Par un arrêt publié au Bulletin le 9 décembre 2026, la Cour de cassation met un terme à plusieurs années de contentieux dans le secteur du bâtiment en confirmant l'annulation des deux conventions collectives nationales signées le 14 décembre 2020.",
+      "publishedAt": "2026-12-15T05:00:00+00:00",
+      "discoveredAt": "2026-12-15T05:14:54.716436+00:00",
+      "topics": []
+    },
+    {
+      "title": "DSN et cotisations Agirc-Arrco : le code 142 reste attendu en cas de suspension du contrat",
+      "url": "https://www.legisocial.fr/actualites-sociales/8291-dsn-cotisations-agirc-arrco-code-142-reste-attendu-cas-suspension-contrat.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Net-entreprises précise les modalités déclaratives des cotisations Agirc-Arrco en cas de suspension du contrat de travail et corrige ses exemples concernant l’identifiant de l’organisme de protection sociale à renseigner en DSN.",
+      "publishedAt": "2026-12-15T05:00:00+00:00",
+      "discoveredAt": "2026-12-15T05:14:54.716553+00:00",
+      "topics": [
+        "DSN",
+        "Cotisations",
+        "Retraite"
+      ]
+    },
+    {
+      "title": "14 décembre 16h45 Contrôle URSSAF : la CEDH condamne l'interdiction de principe faite au cotisant de produire des justificatifs pour la première fois en justice Social Paye Jurisprudence",
+      "url": "https://www.revue-fiduciaire.com/actualite/article/controle-urssaf-la-cedh-condamne-l-interdiction-de-principe-faite-au-cotisant-de-produire-des-justificatifs-pour-la-premiere-fois-en-justice-b2bba5ca-5eb1-463d-9e2c-053812f95ffc",
+      "source": "RF Paye",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Dans un arrêt du 3 décembre 2026, la Cour européenne des droits de l’Homme (CEDH) a sanctionné la position de la Cour de cassation",
+      "publishedAt": "2026-12-14T15:45:00+00:00",
+      "discoveredAt": "2026-12-15T05:14:58.539419+00:00",
+      "topics": [
+        "Cotisations"
+      ]
+    },
+    {
+      "title": "14 décembre 09h30 Vie personnelle du salarié : une attitude déloyale envers l'employeur justifie un licenciement pour faute grave Social Jurisprudence",
+      "url": "https://www.revue-fiduciaire.com/actualite/article/vie-personnelle-du-salarie-une-attitude-deloyale-envers-l-employeur-justifie-un-licenciement-pour-faute-grave",
+      "source": "RF Paye",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "La vie personnelle du salarié n'échappe pas toujours au pouvoir disciplinaire de l'employeur. Ce dernier peut reprocher une faute grave au",
+      "publishedAt": "2026-12-14T08:30:00+00:00",
+      "discoveredAt": "2026-12-15T05:15:01.050796+00:00",
+      "topics": [
+        "Rupture"
+      ]
+    },
+    {
+      "title": "CDD qui se poursuit en CDI : l’indemnité de précarité est-elle due ?",
+      "url": "https://www.editions-tissot.fr/actualite/droit-du-travail/cdd-qui-se-poursuit-en-cdi-l-indemnite-de-precarite-est-elle-due",
+      "source": "Éditions Tissot",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Le salarié embauché sous CDD a droit, lorsque le CDD arrive à son terme, au versement d’une indemnité de fin de contrat également appelée prime de précarité. Celle-ci doit-elle être versée lorsque les relations contractuelles se poursuivent en CDI ? Existe-t-il des exceptions ?",
+      "publishedAt": "2026-12-14T08:20:00+00:00",
+      "discoveredAt": "2026-12-15T05:15:02.204312+00:00",
+      "topics": [
+        "Rupture",
+        "Rémunération"
+      ]
+    },
+    {
+      "title": "Le calendrier 2027 de versement des retraites Agirc-Arrco est disponible",
+      "url": "https://www.agirc-arrco.fr/nous-connaitre/nos-actualites/le-calendrier-2027-de-versement-des-retraites-agirc-arrco-est-disponible/",
+      "source": "Agirc-Arrco",
+      "sourceKind": "OFFICIEL",
+      "summary": "Les dates de paiement de la retraite complémentaire Agirc-Arrco pour l'année 2027 sont disponibles. Consultez le calendrier des versements.",
+      "publishedAt": "2026-12-14T07:19:56+00:00",
+      "discoveredAt": "2026-12-15T05:14:47.752005+00:00",
+      "topics": [
+        "Rémunération",
+        "Retraite"
+      ]
+    },
     {
       "title": "Nouveau calcul montant net social (MNS) 2027 : le décret est publié",
       "url": "https://www.legisocial.fr/actualites-sociales/8289-nouveau-calcul-montant-net-social-mns-2027-decret-publie.html",
