@@ -1,6 +1,64 @@
 {
-  "generated_at": "2026-12-16T01:16:51.510456+00:00",
+  "generated_at": "2026-12-16T12:31:29.439269+00:00",
   "items": [
+    {
+      "title": "Les micro-entrepreneurs ne peuvent pas payer l’Urssaf par carte bancaire au-delà de 1 000 euros",
+      "url": "https://entreprendre.service-public.gouv.fr/actualites/A19190",
+      "source": "Service-Public Pro",
+      "sourceKind": "OFFICIEL",
+      "summary": "Depuis le 9 décembre 2026, les auto-entrepreneurs ne peuvent plus payer l’Urssaf par carte bancaire à partir de 1 000 €",
+      "publishedAt": null,
+      "discoveredAt": "2026-12-16T12:30:43.774219+00:00",
+      "topics": [
+        "Cotisations"
+      ]
+    },
+    {
+      "title": "DSN et contrôles Urssaf : le fichier des CRM 119 et 120 est mis à jour",
+      "url": "https://www.legisocial.fr/actualites-sociales/8292-dsn-controles-urssaf-fichier-crm-119-120-mis-jour.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Net-entreprises a actualisé le fichier recensant les contrôles Urssaf des CRM 119 et 120. L’occasion de faire le point sur les dernières évolutions et les modalités de transmission de ces deux comptes rendus métiers.",
+      "publishedAt": "2026-12-16T05:00:00+00:00",
+      "discoveredAt": "2026-12-16T12:31:21.883803+00:00",
+      "topics": [
+        "DSN",
+        "Cotisations"
+      ]
+    },
+    {
+      "title": "HCR : vérifiez que vos salariés ont bénéficié des jours fériés garantis en 2026",
+      "url": "https://www.legisocial.fr/actualites-sociales/8254-hcr-verifiez-salaries-beneficie-jours-feries-garantis-2027.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "La CCN prévoit 6 jours fériés garantis par an (en plus du 1er mai et de 4 autres jours fériés non garantis) pour les salariés d'établissements permanents ayant au moins 1 an d'ancienneté.",
+      "publishedAt": "2026-12-16T05:00:00+00:00",
+      "discoveredAt": "2026-12-16T12:31:21.883942+00:00",
+      "topics": []
+    },
+    {
+      "title": "Cotisations VRP multicartes 2027 : taux patronal de 6,90 % pour la vieillesse plafonnée",
+      "url": "https://www.legisocial.fr/reperes-sociaux/cotisations-vrp-multicartes-2027-taux.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "En 2027, le taux de la cotisation patronale d’assurance vieillesse plafonnée des VRP multicartes est de 6,90 %, contre 8,55 % pour les salariés de droit commun. Retrouvez les taux de cotisations salariales et patronales des VRP multicartes, les bases de calcul et un exemple de bulletin de paie pour un VRP travaillant pour deux employeurs.",
+      "publishedAt": "2026-12-16T05:00:00+00:00",
+      "discoveredAt": "2026-12-16T12:31:21.884150+00:00",
+      "topics": [
+        "Cotisations",
+        "Rémunération"
+      ]
+    },
+    {
+      "title": "Obligation de sécurité face aux incivilités des clients : l’employeur doit démontrer une véritable politique de prévention des risques",
+      "url": "https://www.legisocial.fr/actualites-sociales/8276-obligation-securite-face-incivilites-clients-employeur-demontrer-veritable-politique-prevention-risques.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Dans un arrêt du 25 novembre 2026, la Cour de cassation rappelle que l'employeur ne peut se prévaloir de quelques mesures ponctuelles de prévention pour échapper à sa responsabilité. Lorsque le salarié invoque un manquement aux règles de sécurité à l'origine d'un accident du travail, il appartient à l'employeur de démontrer qu'il a pris toutes les mesures de prévention.",
+      "publishedAt": "2026-12-16T05:00:00+00:00",
+      "discoveredAt": "2026-12-16T12:31:21.884344+00:00",
+      "topics": []
+    },
     {
       "title": "15 décembre 17h15 Titres-restaurant : que va changer la loi adoptée le 14 décembre 2026 ? Social Paye Projet de texte",
       "url": "https://www.revue-fiduciaire.com/actualite/article/titres-restaurant-que-va-changer-la-loi-adoptee-le-14-decembre-2026",
@@ -9,6 +67,16 @@
       "summary": "Après le compromis trouvé en commission mixte paritaire, la proposition de loi visant à moderniser et rééquilibrer le fonctionnement du",
       "publishedAt": "2026-12-15T16:15:00+00:00",
       "discoveredAt": "2026-12-16T01:16:47.609173+00:00",
+      "topics": []
+    },
+    {
+      "title": "15 décembre 17h15 Titres-restaurant : que va changer la loi adoptée le 14 décembre 2026 ? Social Paye Projet de texte",
+      "url": "https://www.revue-fiduciaire.com/actualite/article/titres-restaurant-que-va-changer-la-loi-adoptee-le-14-decembre-2026-ba73a821-4019-470f-81fc-6d932d7c8bf2",
+      "source": "RF Paye",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Après le compromis trouvé en commission mixte paritaire, la proposition de loi visant à moderniser et rééquilibrer le fonctionnement du",
+      "publishedAt": "2026-12-15T16:15:00+00:00",
+      "discoveredAt": "2026-12-16T12:31:25.773903+00:00",
       "topics": []
     },
     {
