@@ -1,6 +1,46 @@
 {
-  "generated_at": "2026-12-15T05:15:02.253961+00:00",
+  "generated_at": "2026-12-16T01:16:51.510456+00:00",
   "items": [
+    {
+      "title": "15 décembre 17h15 Titres-restaurant : que va changer la loi adoptée le 14 décembre 2026 ? Social Paye Projet de texte",
+      "url": "https://www.revue-fiduciaire.com/actualite/article/titres-restaurant-que-va-changer-la-loi-adoptee-le-14-decembre-2026",
+      "source": "RF Paye",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Après le compromis trouvé en commission mixte paritaire, la proposition de loi visant à moderniser et rééquilibrer le fonctionnement du",
+      "publishedAt": "2026-12-15T16:15:00+00:00",
+      "discoveredAt": "2026-12-16T01:16:47.609173+00:00",
+      "topics": []
+    },
+    {
+      "title": "15 décembre 12h29 Accident du travail d’un salarié n'ayant pas signé son CDD : la faute inexcusable reste présumée Social Jurisprudence",
+      "url": "https://www.revue-fiduciaire.com/actualite/article/accident-du-travail-d-un-salarie-n-ayant-pas-signe-son-cdd-la-faute-inexcusable-reste-presumee",
+      "source": "RF Paye",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "La faute inexcusable de l’employeur est présumée quand un salarié en CDD, exposé à un risque pour sa santé et sa sécurité, a un",
+      "publishedAt": "2026-12-15T11:29:50+00:00",
+      "discoveredAt": "2026-12-16T01:16:50.305236+00:00",
+      "topics": []
+    },
+    {
+      "title": "CDD non signé et accident du travail",
+      "url": "https://www.legisocial.fr/jurisprudences-sociales/1713-cdd-signe-accident-travail.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "L’employeur ne peut pas invoquer l’absence de signature d’un CDD par le salarié pour écarter une présomption de faute inexcusable en cas d’accident du travail sur un poste à risques",
+      "publishedAt": "2026-12-15T11:00:00+00:00",
+      "discoveredAt": "2026-12-16T01:16:43.852506+00:00",
+      "topics": []
+    },
+    {
+      "title": "Réforme des titres restaurant : dématérialisation, courses alimentaires pérennisées et fin des avantages pour les employeurs",
+      "url": "https://www.editions-tissot.fr/actualite/droit-du-travail/reforme-des-titres-restaurant-perennisation-de-leur-usage-etendu-et-fin-des-remises-commerciales-accordees-par-les-emetteurs",
+      "source": "Éditions Tissot",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "",
+      "publishedAt": "2026-12-15T07:15:00+00:00",
+      "discoveredAt": "2026-12-16T01:16:51.462912+00:00",
+      "topics": []
+    },
     {
       "title": "Géolocalisation des salariés : un outil de contrôle strictement encadré",
       "url": "https://www.legisocial.fr/actualites-sociales/8250-geolocalisation-salaries-outil-controle-strictement-encadre.html",
@@ -33,6 +73,32 @@
         "DSN",
         "Cotisations",
         "Retraite"
+      ]
+    },
+    {
+      "title": "Cotisation accident du travail 2027",
+      "url": "https://www.legisocial.fr/reperes-sociaux/cotisation-accident-travail-2027.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Le dernier taux net moyen national de cotisation AT/MP connu s’élève à 2,08 %. Le taux applicable à chaque entreprise dépend notamment de son effectif, de son activité et de sa sinistralité. Découvrez les règles de tarification des accidents du travail et maladies professionnelles en 2027, les nouveaux principes du taux unique et un exemple de calcul de la cotisation patronale.",
+      "publishedAt": "2026-12-15T05:00:00+00:00",
+      "discoveredAt": "2026-12-16T01:16:43.852784+00:00",
+      "topics": [
+        "Cotisations"
+      ]
+    },
+    {
+      "title": "Cotisation OPPBTP 2027",
+      "url": "https://www.legisocial.fr/reperes-sociaux/cotisation-oppbtp-2027-taux-entreprises-btp.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "En 2026, le taux de cotisation OPPBTP est fixé à 0,11 % des salaires bruts, indemnités de congés payés comprises, dans l'attente de sa revalorisation en 2027. Pour les entreprises du BTP qui font appel à des intérimaires, la contribution est calculée sur la base d’un salaire horaire de référence de 14,91 € (valeur 2026). Découvrez les règles de calcul de cette cotisation patronale.",
+      "publishedAt": "2026-12-15T05:00:00+00:00",
+      "discoveredAt": "2026-12-16T01:16:43.852909+00:00",
+      "topics": [
+        "Cotisations",
+        "Congés",
+        "Rémunération"
       ]
     },
     {
