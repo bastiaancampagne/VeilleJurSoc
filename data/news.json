@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T13:58:52.997115+00:00",
+  "generated_at": "2026-12-18T18:58:58.266233+00:00",
   "items": [
     {
       "title": "Minima conventionnels inférieurs au SMIC : il est temps d’agir pour les 147 branches concernées",
@@ -8119,10 +8119,6 @@
     {
       "source": "Assurance Maladie",
       "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "Agirc-Arrco",
-      "error": "<urlopen error timed out>"
     }
   ]
 }
