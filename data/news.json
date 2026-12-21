@@ -1,6 +1,48 @@
 {
-  "generated_at": "2026-12-21T08:59:43.176784+00:00",
+  "generated_at": "2026-12-21T19:05:07.960616+00:00",
   "items": [
+    {
+      "title": "21 décembre 14h00 Prime de partage de la valeur : la LFSS 2027 prolonge et étend l'exonération renforcée Social Paye Projet de texte LFSS 2027",
+      "url": "https://www.revue-fiduciaire.com/actualite/article/prime-de-partage-de-la-valeur-la-lfss-2027-prolonge-et-etend-l-exoneration-renforcee",
+      "source": "RF Paye",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Définitivement adoptée le 18 décembre 2026, la loi de financement de la sécurité sociale (LFSS) pour 2027 prolonge d'un an",
+      "publishedAt": "2026-12-21T13:00:00+00:00",
+      "discoveredAt": "2026-12-21T19:05:04.485024+00:00",
+      "topics": [
+        "Rémunération"
+      ]
+    },
+    {
+      "title": "21 décembre 13h00 Les régimes social et fiscal des indemnités de rupture passés au tamis des lois de budget pour 2027 Social Paye Projet de texte LFSS 2027 Loi de finances pour 2027",
+      "url": "https://www.revue-fiduciaire.com/actualite/article/les-regimes-social-et-fiscal-des-indemnites-de-rupture-passes-au-tamis-des-lois-de-budget-pour-2027-ad3b2642-c53c-47d8-bfd8-df1bbcd0a8f4",
+      "source": "RF Paye",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Définitivement adoptées le 18 décembre 2026, les lois de financement de la sécurité sociale (LFSS) et de finances (LF) pour 2027",
+      "publishedAt": "2026-12-21T12:00:00+00:00",
+      "discoveredAt": "2026-12-21T19:05:07.122601+00:00",
+      "topics": []
+    },
+    {
+      "title": "Faute inexcusable de l'employeur et charge de la preuve: revirement de jurisprudence",
+      "url": "https://www.legisocial.fr/jurisprudences-sociales/1714-faute-inexcusable-employeur-charge-preuve-revirement-jurisprudence.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "L’employeur poursuivi en reconnaissance de faute inexcusable doit désormais justifier des mesures prises au titre de son obligation de sécurité.",
+      "publishedAt": "2026-12-21T11:00:00+00:00",
+      "discoveredAt": "2026-12-21T19:05:01.276627+00:00",
+      "topics": []
+    },
+    {
+      "title": "Discipline : pouvez-vous prendre une sanction pécuniaire à l'encontre d’un salarié fautif ?",
+      "url": "https://www.editions-tissot.fr/actualite/droit-du-travail/discipline-pouvez-vous-prendre-une-sanction-pecuniaire-a-lencontre-dun-salarie-fautif",
+      "source": "Éditions Tissot",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "",
+      "publishedAt": "2026-12-21T09:20:00+00:00",
+      "discoveredAt": "2026-12-21T19:05:07.910037+00:00",
+      "topics": []
+    },
     {
       "title": "21 décembre 08h00 La LFSS 2027 réforme la réduction générale dégressive unique de cotisations patronales (RGDU) en défaveur des employeurs Social Paye Projet de texte LFSS 2027",
       "url": "https://www.revue-fiduciaire.com/actualite/article/la-lfss-2027-reforme-la-reduction-generale-degressive-unique-de-cotisations-patronales-rgdu-en-defaveur-des-employeurs",
@@ -8154,8 +8196,16 @@
       "error": "Remote end closed connection without response"
     },
     {
+      "source": "Service-Public Pro",
+      "error": "<urlopen error timed out>"
+    },
+    {
       "source": "Assurance Maladie",
       "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Agirc-Arrco",
+      "error": "<urlopen error timed out>"
     }
   ]
 }
