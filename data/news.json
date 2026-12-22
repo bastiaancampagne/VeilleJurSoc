@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T16:51:14.474076+00:00",
+  "generated_at": "2026-12-22T22:02:51.750718+00:00",
   "items": [
     {
       "title": "22 décembre 09h00 Indemnités de rupture : le projet de loi de finances pour 2027 impose la fraction supérieure à un PASS dès 2026 Fiscal Projet de texte Loi de finances pour 2027",
@@ -8320,6 +8320,10 @@
     {
       "source": "Assurance Maladie",
       "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Agirc-Arrco",
+      "error": "<urlopen error timed out>"
     }
   ]
 }
