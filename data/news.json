@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T08:58:55.526313+00:00",
+  "generated_at": "2026-12-22T16:51:14.474076+00:00",
   "items": [
     {
       "title": "22 décembre 09h00 Indemnités de rupture : le projet de loi de finances pour 2027 impose la fraction supérieure à un PASS dès 2026 Fiscal Projet de texte Loi de finances pour 2027",
@@ -32,6 +32,74 @@
       "publishedAt": "2026-12-22T05:00:00+00:00",
       "discoveredAt": "2026-12-22T08:58:50.462866+00:00",
       "topics": []
+    },
+    {
+      "title": "Exonération LODEOM en 2027 : barèmes et modalités de calcul",
+      "url": "https://www.legisocial.fr/reperes-sociaux/exoneration-lodeom-2027-baremes-modalites-calcul.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "En 2027, l’exonération LODEOM permet aux employeurs éligibles de bénéficier d’un allègement de cotisations patronales pour les rémunérations pouvant aller jusqu’à 4,5 SMIC selon le barème applicable. Retrouvez les 6 barèmes d’exonération, les valeurs du paramètre T et les modalités de calcul de l’exonération LODEOM, illustrées par des exemples chiffrés.",
+      "publishedAt": "2026-12-22T05:00:00+00:00",
+      "discoveredAt": "2026-12-22T16:51:12.043189+00:00",
+      "topics": [
+        "SMIC",
+        "Cotisations",
+        "Rémunération"
+      ]
+    },
+    {
+      "title": "Cotisation d’allocations familiales 2027 : taux de 5,25 % ou 3,45 %",
+      "url": "https://www.legisocial.fr/reperes-sociaux/cotisation-allocations-familiales-2027-taux.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "En 2027, le taux de la cotisation patronale d’allocations familiales est fixé à 5,25 %. Toutefois, les employeurs bénéficiant de certaines exonérations spécifiques de cotisations patronales peuvent encore appliquer un taux réduit de 3,45 % pour les salariés dont la rémunération annuelle ne dépasse pas 3,5 fois le SMIC en vigueur au 31 décembre 2023.",
+      "publishedAt": "2026-12-22T05:00:00+00:00",
+      "discoveredAt": "2026-12-22T16:51:12.043323+00:00",
+      "topics": [
+        "SMIC",
+        "Cotisations",
+        "Rémunération"
+      ]
+    },
+    {
+      "title": "Réduction de cotisations TEPA 2027 sur les heures supplémentaires",
+      "url": "https://www.legisocial.fr/reperes-sociaux/reduction-cotisations-tepa-2027-heures-supplementaires.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "En 2027, les heures supplémentaires bénéficient d’une réduction de cotisations salariales pouvant atteindre 11,31 % et d’une déduction forfaitaire patronale de 1,50 € ou 0,50 € par heure selon l’effectif de l’entreprise. Les heures complémentaires ouvrent également droit à la réduction salariale. Retrouvez les barèmes applicables en 2027 et les modalités de calcul de ces deux dispositifs en paie.",
+      "publishedAt": "2026-12-22T05:00:00+00:00",
+      "discoveredAt": "2026-12-22T16:51:12.043454+00:00",
+      "topics": [
+        "Cotisations",
+        "Rémunération"
+      ]
+    },
+    {
+      "title": "Cotisation maladie 2027 : quand appliquer le taux réduit de 7 % ?",
+      "url": "https://www.legisocial.fr/reperes-sociaux/cotisation-maladie-2027-taux.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Ce tableau indique le taux de cotisation patronale d’assurance maladie applicable en 2027 ainsi que le seuil de rémunération ouvrant droit au taux réduit de 7 %. Il sert à calculer précisément la charge patronale sur chaque bulletin et à vérifier la conformité des exonérations.",
+      "publishedAt": "2026-12-22T05:00:00+00:00",
+      "discoveredAt": "2026-12-22T16:51:12.043579+00:00",
+      "topics": [
+        "Cotisations",
+        "Rémunération"
+      ]
+    },
+    {
+      "title": "Réduction Fillon 2027 : calcul de la RGDU pour les rémunérations inférieures à 3 SMIC",
+      "url": "https://www.legisocial.fr/reperes-sociaux/reduction-fillon-2027-calcul-rgdu.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "En 2027, la réduction Fillon, désormais appelée réduction générale dégressive unique (RGDU), s’applique aux rémunérations inférieures à 3 SMIC de référence. Plusieurs nouveautés modifient son calcul, notamment la prise en compte de l’épargne salariale et des minima conventionnels inférieurs au SMIC. Retrouvez les coefficients applicables, les formules de calcul et un exemple chiffré intégrant une prime d’intéressement.",
+      "publishedAt": "2026-12-22T05:00:00+00:00",
+      "discoveredAt": "2026-12-22T16:51:12.043739+00:00",
+      "topics": [
+        "SMIC",
+        "RGDU",
+        "Rémunération"
+      ]
     },
     {
       "title": "Bulletins de paie : changements à anticiper au 1er janvier 2027",
