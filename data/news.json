@@ -1,6 +1,18 @@
 {
-  "generated_at": "2026-12-21T19:05:07.960616+00:00",
+  "generated_at": "2026-12-22T01:31:29.388352+00:00",
   "items": [
+    {
+      "title": "Bulletins de paie : changements à anticiper au 1er janvier 2027",
+      "url": "https://entreprendre.service-public.gouv.fr/actualites/A19192",
+      "source": "Service-Public Pro",
+      "sourceKind": "OFFICIEL",
+      "summary": "Bulletin de paie : de nouvelles obligations pour les entreprises",
+      "publishedAt": null,
+      "discoveredAt": "2026-12-22T01:29:39.686623+00:00",
+      "topics": [
+        "Rémunération"
+      ]
+    },
     {
       "title": "21 décembre 14h00 Prime de partage de la valeur : la LFSS 2027 prolonge et étend l'exonération renforcée Social Paye Projet de texte LFSS 2027",
       "url": "https://www.revue-fiduciaire.com/actualite/article/prime-de-partage-de-la-valeur-la-lfss-2027-prolonge-et-etend-l-exoneration-renforcee",
@@ -8194,10 +8206,6 @@
     {
       "source": "URSSAF",
       "error": "Remote end closed connection without response"
-    },
-    {
-      "source": "Service-Public Pro",
-      "error": "<urlopen error timed out>"
     },
     {
       "source": "Assurance Maladie",
