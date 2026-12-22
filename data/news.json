@@ -1,6 +1,38 @@
 {
-  "generated_at": "2026-12-22T01:31:29.388352+00:00",
+  "generated_at": "2026-12-22T08:58:55.526313+00:00",
   "items": [
+    {
+      "title": "22 décembre 09h00 Indemnités de rupture : le projet de loi de finances pour 2027 impose la fraction supérieure à un PASS dès 2026 Fiscal Projet de texte Loi de finances pour 2027",
+      "url": "https://www.revue-fiduciaire.com/actualite/article/indemnites-de-rupture-le-projet-de-loi-de-finances-pour-2027-impose-la-fraction-superieure-a-un-pass-des-2026-5a6b53df-aa08-4749-a728-5eddbfa59c1b",
+      "source": "RF Paye",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Définitivement adopté le 18 décembre 2026, le projet de loi de finances pour 2027 modifie profondément le régime fiscal des indemnités",
+      "publishedAt": "2026-12-22T08:00:00+00:00",
+      "discoveredAt": "2026-12-22T08:58:53.089643+00:00",
+      "topics": []
+    },
+    {
+      "title": "Comment calculer le montant net social au 1er janvier 2027 ?",
+      "url": "https://www.legisocial.fr/actualites-sociales/8296-comment-calculer-montant-net-social-1er-janvier-2027.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Au 1er janvier 2027, les modalités de calcul du montant net social évoluent. Net-entreprises rappelle les contributions patronales à intégrer et précise le traitement de la participation du CSE au financement de la mutuelle des salariés.",
+      "publishedAt": "2026-12-22T05:00:00+00:00",
+      "discoveredAt": "2026-12-22T08:58:50.462660+00:00",
+      "topics": [
+        "Net social"
+      ]
+    },
+    {
+      "title": "L’humour comme outil de leadership : atouts, risques et responsabilités",
+      "url": "https://www.legisocial.fr/actualites-sociales/7665-humour-outil-leadership-atouts-risques-responsabilites.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "L’intelligence émotionnelle s’impose aujourd’hui comme une compétence clé du management moderne. Parmi ses déclinaisons, l’humour, souvent relégué au second plan, peut pourtant devenir un levier puissant de cohésion, de motivation et de performance. Mais son usage, lorsqu’il est mal maîtrisé, peut aussi générer des effets délétères, voire engager la responsabilité de l’employeur en cas de dérives.",
+      "publishedAt": "2026-12-22T05:00:00+00:00",
+      "discoveredAt": "2026-12-22T08:58:50.462866+00:00",
+      "topics": []
+    },
     {
       "title": "Bulletins de paie : changements à anticiper au 1er janvier 2027",
       "url": "https://entreprendre.service-public.gouv.fr/actualites/A19192",
@@ -12,6 +44,16 @@
       "topics": [
         "Rémunération"
       ]
+    },
+    {
+      "title": "21 décembre 15h00 Les régimes social et fiscal des indemnités de rupture passés au tamis des lois de budget pour 2027 Social Paye Projet de texte LFSS 2027 Loi de finances pour 2027",
+      "url": "https://www.revue-fiduciaire.com/actualite/article/les-regimes-social-et-fiscal-des-indemnites-de-rupture-passes-au-tamis-des-lois-de-budget-pour-2027-e875f71a-53cc-4f84-8c55-4e0e6528bdd7",
+      "source": "RF Paye",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Définitivement adoptées le 18 décembre 2026, les lois de financement de la sécurité sociale (LFSS) et de finances (LF) pour 2027",
+      "publishedAt": "2026-12-21T14:00:00+00:00",
+      "discoveredAt": "2026-12-22T08:58:54.863009+00:00",
+      "topics": []
     },
     {
       "title": "21 décembre 14h00 Prime de partage de la valeur : la LFSS 2027 prolonge et étend l'exonération renforcée Social Paye Projet de texte LFSS 2027",
@@ -8210,10 +8252,6 @@
     {
       "source": "Assurance Maladie",
       "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "Agirc-Arrco",
-      "error": "<urlopen error timed out>"
     }
   ]
 }
