@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T17:23:01.633741+00:00",
+  "generated_at": "2026-12-23T23:03:07.553174+00:00",
   "items": [
     {
       "title": "23 décembre 08h15 Régime des IJSS maladie et AT/MP, allocations chômage : les lois de budget pour 2027 serrent la vis Social Paye Projet de texte Loi de finances pour 2027 LFSS 2027",
@@ -8437,6 +8437,10 @@
     {
       "source": "Assurance Maladie",
       "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Agirc-Arrco",
+      "error": "<urlopen error timed out>"
     }
   ]
 }
