@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T11:32:45.166027+00:00",
+  "generated_at": "2026-12-24T18:50:22.518218+00:00",
   "items": [
     {
       "title": "24 décembre 09h00 Le projet de décret sur la baisse de la cotisation maladie et le paramétrage 2027 de la RGDU Paye Projet de texte",
@@ -71,6 +71,18 @@
       "publishedAt": "2026-12-24T05:00:00+00:00",
       "discoveredAt": "2026-12-24T11:32:40.687651+00:00",
       "topics": []
+    },
+    {
+      "title": "Épargne salariale 2027 : abondement du PEE limité à 3 912 € et du PERCO à 7 824 €",
+      "url": "https://www.legisocial.fr/reperes-sociaux/epargne-salariale-2027-abondement-pee-limite.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "En 2027, l’abondement de l’employeur est plafonné à 3 912 € pour le PEE et à 7 824 € pour le PERCO, soit respectivement 8 % et 16 % du plafond annuel de la Sécurité sociale. Une seconde limite s’applique, l’abondement ne pouvant excéder le triple du versement du salarié. Retrouvez les règles de calcul et un exemple d’application en paie.",
+      "publishedAt": "2026-12-24T05:00:00+00:00",
+      "discoveredAt": "2026-12-24T18:50:19.532759+00:00",
+      "topics": [
+        "Rémunération"
+      ]
     },
     {
       "title": "23 décembre 08h15 Régime des IJSS maladie et AT/MP, allocations chômage : les lois de budget pour 2027 serrent la vis Social Paye Projet de texte Loi de finances pour 2027 LFSS 2027",
@@ -8493,11 +8505,15 @@
     },
     {
       "source": "URSSAF",
-      "error": "Remote end closed connection without response"
+      "error": "<urlopen error timed out>"
     },
     {
       "source": "Assurance Maladie",
       "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Agirc-Arrco",
+      "error": "<urlopen error timed out>"
     }
   ]
 }
