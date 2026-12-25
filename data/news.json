@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T06:09:13.565396+00:00",
+  "generated_at": "2026-12-25T13:55:57.129573+00:00",
   "items": [
     {
       "title": "Comment utiliser les tests salivaires pour détecter la consommation de drogues dans l’entreprise ?",
@@ -8550,6 +8550,10 @@
     {
       "source": "URSSAF",
       "error": "<urlopen error timed out>"
+    },
+    {
+      "source": "Service-Public Pro",
+      "error": "Remote end closed connection without response"
     },
     {
       "source": "Assurance Maladie",
