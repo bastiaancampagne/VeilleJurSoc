@@ -1,6 +1,73 @@
 {
-  "generated_at": "2026-12-28T01:12:59.380006+00:00",
+  "generated_at": "2026-12-28T08:13:00.132120+00:00",
   "items": [
+    {
+      "title": "28 décembre 08h00 Incendies de l'été 2026 et cyclone Chido à Mayotte : les mesures « paye » de la LFSS 2027 en faveur des employeurs Paye Projet de texte LFSS 2027",
+      "url": "https://www.revue-fiduciaire.com/actualite/article/incendies-de-l-ete-2026-et-cyclone-chido-a-mayotte-les-mesures-paye-de-la-lfss-2027-en-faveur-des-employeurs",
+      "source": "RF Paye",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Définitivement adoptée le 18 décembre 2026 par l'Assemblée nationale, la loi de financement de la sécurité sociale (LFSS) pour 2027",
+      "publishedAt": "2026-12-28T07:00:00+00:00",
+      "discoveredAt": "2026-12-28T08:12:57.900329+00:00",
+      "topics": []
+    },
+    {
+      "title": "28 décembre 08h00 La réduction de cotisations patronales « sapeurs-pompiers volontaires » pérennisée par la LFSS 2027 Paye Projet de texte LFSS 2027",
+      "url": "https://www.revue-fiduciaire.com/actualite/article/la-reduction-de-cotisations-patronales-sapeurs-pompiers-volontaires-perennisee-par-la-lfss-2027",
+      "source": "RF Paye",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "La loi de financement de la sécurité sociale (LFSS) pour 2027 pérennise la réduction de cotisations patronales dont bénéficient les",
+      "publishedAt": "2026-12-28T07:00:00+00:00",
+      "discoveredAt": "2026-12-28T08:12:59.390585+00:00",
+      "topics": [
+        "Cotisations"
+      ]
+    },
+    {
+      "title": "RGPD, email, caméra… idées reçues sur le contrôle des salariés",
+      "url": "https://www.editions-tissot.fr/actualite/droit-du-travail/rgpd-email-camera-idees-recues-sur-le-controle-des-salaries",
+      "source": "Éditions Tissot",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "",
+      "publishedAt": "2026-12-28T07:00:00+00:00",
+      "discoveredAt": "2026-12-28T08:13:00.059280+00:00",
+      "topics": []
+    },
+    {
+      "title": "Inspection du travail : étendue des pouvoirs de contrôle et délit d’obstacle",
+      "url": "https://www.legisocial.fr/actualites-sociales/7651-inspection-travail-etendue-pouvoirs-controle-delit-obstacle.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Les agents de contrôle de l’inspection du travail jouent un rôle fondamental dans la garantie du respect du droit du travail. Pour les employeurs, faire obstacle à leurs vérifications constitue une infraction pénale passible d’un an d’emprisonnement et de 37 500 euros d’amende.",
+      "publishedAt": "2026-12-28T05:00:00+00:00",
+      "discoveredAt": "2026-12-28T08:12:55.364708+00:00",
+      "topics": []
+    },
+    {
+      "title": "Le contrôle URSSAF : entre pouvoir d’investigation et garanties procédurales",
+      "url": "https://www.legisocial.fr/actualites-sociales/7660-controle-urssaf-pouvoir-investigation-garanties-procedurales.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Le contrôle URSSAF est un outil puissant de vérification du respect des obligations sociales des employeurs.",
+      "publishedAt": "2026-12-28T05:00:00+00:00",
+      "discoveredAt": "2026-12-28T08:12:55.364871+00:00",
+      "topics": [
+        "Cotisations"
+      ]
+    },
+    {
+      "title": "RGDU et PLFSS 2027 : les nouvelles règles de calcul",
+      "url": "https://www.legisocial.fr/actualites-sociales/8300-rgdu-plfss-2027-nouvelles-regles-calcul.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Le PLFSS 2027 prévoit de modifier les modalités de calcul de la réduction générale dégressive unique (RGDU). L’intéressement, la participation et les abondements de l’employeur pourraient désormais impacter le montant des allègements de cotisations patronales.",
+      "publishedAt": "2026-12-28T05:00:00+00:00",
+      "discoveredAt": "2026-12-28T08:12:55.365045+00:00",
+      "topics": [
+        "RGDU",
+        "Cotisations"
+      ]
+    },
     {
       "title": "Comment utiliser les tests salivaires pour détecter la consommation de drogues dans l’entreprise ?",
       "url": "https://www.legisocial.fr/actualites-sociales/7050-comment-utiliser-tests-salivaires-detecter-consommation-drogues-entreprise.html",
@@ -8554,10 +8621,6 @@
     {
       "source": "Assurance Maladie",
       "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "Agirc-Arrco",
-      "error": "<urlopen error timed out>"
     }
   ]
 }
