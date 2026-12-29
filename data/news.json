@@ -1,6 +1,16 @@
 {
-  "generated_at": "2026-12-29T11:05:30.295290+00:00",
+  "generated_at": "2026-12-29T18:56:14.677464+00:00",
   "items": [
+    {
+      "title": "Attestation France Travail : simplification des modalités de remise au salarié",
+      "url": "https://entreprendre.service-public.gouv.fr/actualites/A19205",
+      "source": "Service-Public Pro",
+      "sourceKind": "OFFICIEL",
+      "summary": "L'employeur n'aura plus à remettre au salarié l'attestation France Travail à compter du 1er juillet 2027",
+      "publishedAt": null,
+      "discoveredAt": "2026-12-29T18:54:23.933685+00:00",
+      "topics": []
+    },
     {
       "title": "29 décembre 09h39 La LFSS 2027 facilite le parcours des salariés effectuant un don d'organes ou de moelle osseuse Social Paye Projet de texte LFSS 2027",
       "url": "https://www.revue-fiduciaire.com/actualite/article/la-lfss-2027-facilite-le-parcours-des-salaries-effectuant-un-don-d-organes-ou-de-moelle-osseuse-be706b58-5157-48c8-9716-5b90c9ff1684",
@@ -98,6 +108,55 @@
       "discoveredAt": "2026-12-29T11:05:25.755142+00:00",
       "topics": [
         "Cotisations"
+      ]
+    },
+    {
+      "title": "Frais de télétravail 2027 : jusqu’à 2,70 € par jour exonérés de cotisations",
+      "url": "https://www.legisocial.fr/reperes-sociaux/frais-teletravail-2027-270-jour-exoneres-cotisations.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "2,70 € par jour télétravaillé, dans la limite de 59,40 € par mois. C’est le plafond d’exonération à retenir en 2027 pour les frais de télétravail lorsque l’employeur choisit le forfait journalier de droit commun. Comment calculer l’allocation mensuelle pour un salarié qui télétravaille deux jours par semaine ? Quelle part du loyer peut être remboursée sur justificatifs ?",
+      "publishedAt": "2026-12-29T05:00:00+00:00",
+      "discoveredAt": "2026-12-29T18:56:10.199175+00:00",
+      "topics": [
+        "Cotisations"
+      ]
+    },
+    {
+      "title": "Barème de saisie sur rémunération 2027",
+      "url": "https://www.legisocial.fr/reperes-sociaux/bareme-saisie-remuneration-2027.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "149,17 € par mois et par personne à charge, c’est la majoration à appliquer à chaque seuil du barème de saisie sur rémunération en 2027. Comment déterminer la part saisissable du salaire net et le montant à verser au salarié ? Retrouvez les barèmes mensuel et annuel ainsi qu’un exemple de calcul pour un salaire net de 2 000 €.",
+      "publishedAt": "2026-12-29T05:00:00+00:00",
+      "discoveredAt": "2026-12-29T18:56:10.199320+00:00",
+      "topics": [
+        "Rémunération"
+      ]
+    },
+    {
+      "title": "Allocations forfaitaires pour frais professionnels 2027",
+      "url": "https://www.legisocial.fr/reperes-sociaux/allocations-forfaitaires-frais-professionnels-2027.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "21,80 € par repas, c’est la limite d’exonération de cotisations sociales en 2027 pour un salarié en déplacement contraint de déjeuner au restaurant. Retrouvez les barèmes des allocations forfaitaires pour frais de repas, de grand déplacement et de mobilité professionnelle, revalorisés de 1,7 % au 1er janvier 2027.",
+      "publishedAt": "2026-12-29T05:00:00+00:00",
+      "discoveredAt": "2026-12-29T18:56:10.199930+00:00",
+      "topics": [
+        "Cotisations"
+      ]
+    },
+    {
+      "title": "Limites d’exonération des indemnités de petit déplacement dans le BTP en 2027",
+      "url": "https://www.legisocial.fr/reperes-sociaux/limites-exoneration-indemnites-petit-deplacement-btp-2027.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "10,40 € par repas sur chantier, c’est la limite d’exonération retenue en 2027 pour un ouvrier du BTP qui ne peut pas rentrer déjeuner et n’est pas contraint de manger au restaurant. Pour les frais de transport, le plafond dépend du kilométrage aller-retour. L’indemnité de trajet, quant à elle, entre intégralement dans le salaire brut soumis à cotisations.",
+      "publishedAt": "2026-12-29T05:00:00+00:00",
+      "discoveredAt": "2026-12-29T18:56:10.200051+00:00",
+      "topics": [
+        "Cotisations",
+        "Rémunération"
       ]
     },
     {
@@ -8814,6 +8873,10 @@
     {
       "source": "Assurance Maladie",
       "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Agirc-Arrco",
+      "error": "<urlopen error timed out>"
     }
   ]
 }
