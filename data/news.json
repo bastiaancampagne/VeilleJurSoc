@@ -1,6 +1,18 @@
 {
-  "generated_at": "2026-12-30T07:59:27.710467+00:00",
+  "generated_at": "2026-12-30T16:11:53.103684+00:00",
   "items": [
+    {
+      "title": "30 décembre 11h13 Le modèle de bulletin de paye transitoire peut être utilisé un an de plus, jusqu'au 1er janvier 2028 Social Paye Journal officiel",
+      "url": "https://www.revue-fiduciaire.com/actualite/article/le-modele-de-bulletin-de-paye-transitoire-peut-etre-utilise-un-an-de-plus-jusqu-au-1er-janvier-2028",
+      "source": "RF Paye",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Un arrêté publié au Journal officiel du 30 décembre 2026 prolonge encore d’un an la durée de vie du modèle de bulletin de paye",
+      "publishedAt": "2026-12-30T10:13:52+00:00",
+      "discoveredAt": "2026-12-30T16:11:47.566399+00:00",
+      "topics": [
+        "Rémunération"
+      ]
+    },
     {
       "title": "30 décembre 08h15 La loi de modernisation des titres-restaurant est publiée Social Paye Journal officiel",
       "url": "https://www.revue-fiduciaire.com/actualite/article/la-loi-de-modernisation-des-titres-restaurant-est-publiee",
@@ -62,6 +74,18 @@
       "publishedAt": "2026-12-30T05:00:00+00:00",
       "discoveredAt": "2026-12-30T07:59:19.234560+00:00",
       "topics": []
+    },
+    {
+      "title": "Mayotte : le SMIC augmente de 3,30 % au 1er janvier 2027",
+      "url": "https://www.legisocial.fr/actualites-sociales/8311-mayotte-smic-augmente-330-1er-janvier-2027.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Après une première hausse en décembre, le SMIC mahorais augmente de nouveau de 3,30 % au 1er janvier 2027. Son montant horaire brut passe à 10,03 €, poursuivant ainsi son alignement progressif sur le SMIC net métropolitain.",
+      "publishedAt": "2026-12-30T05:00:00+00:00",
+      "discoveredAt": "2026-12-30T16:11:43.881174+00:00",
+      "topics": [
+        "SMIC"
+      ]
     },
     {
       "title": "Attestation France Travail : simplification des modalités de remise au salarié",
