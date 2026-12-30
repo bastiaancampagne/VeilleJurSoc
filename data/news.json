@@ -1,6 +1,68 @@
 {
-  "generated_at": "2026-12-30T00:45:43.664895+00:00",
+  "generated_at": "2026-12-30T07:59:27.710467+00:00",
   "items": [
+    {
+      "title": "30 décembre 08h15 La loi de modernisation des titres-restaurant est publiée Social Paye Journal officiel",
+      "url": "https://www.revue-fiduciaire.com/actualite/article/la-loi-de-modernisation-des-titres-restaurant-est-publiee",
+      "source": "RF Paye",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "La loi visant à moderniser et rééquilibrer le fonctionnement du titre-restaurant a été publiée au Journal officiel du 24 décembre",
+      "publishedAt": "2026-12-30T07:15:00+00:00",
+      "discoveredAt": "2026-12-30T07:59:22.499903+00:00",
+      "topics": []
+    },
+    {
+      "title": "30 décembre 08h10 Contribution AGEFIPH : la disparition progressive de la déduction au titre des ECAP est programmée Social Paye Journal officiel",
+      "url": "https://www.revue-fiduciaire.com/actualite/article/contribution-agefiph-la-disparition-progressive-de-la-deduction-au-titre-des-ecap-est-programmee",
+      "source": "RF Paye",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Les employeurs assujettis à l'obligation d'emploi des travailleurs handicapés (OETH) dont des salariés occupent des emplois exigeant des",
+      "publishedAt": "2026-12-30T07:10:00+00:00",
+      "discoveredAt": "2026-12-30T07:59:24.355351+00:00",
+      "topics": []
+    },
+    {
+      "title": "30 décembre 08h00 Salariés en charge d’un enfant atteint d'un handicap lourd ou gravement malade : le déblocage des plans d'épargne retraite est opérationnel Social Paye Journal officiel",
+      "url": "https://www.revue-fiduciaire.com/actualite/article/salaries-en-charge-d-un-enfant-atteint-d-un-handicap-lourd-ou-gravement-malade-le-deblocage-des-plans-d-epargne-retraite-est-operationnel",
+      "source": "RF Paye",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "La loi visant à améliorer la protection et l’accompagnement des parents d'enfants atteints d’un cancer, d’une maladie grave ou",
+      "publishedAt": "2026-12-30T07:00:00+00:00",
+      "discoveredAt": "2026-12-30T07:59:26.608624+00:00",
+      "topics": []
+    },
+    {
+      "title": "Jours fériés 2027 : quelles sont les règles applicables ?",
+      "url": "https://www.legisocial.fr/actualites-sociales/8286-jours-feries-2027-quelles-sont-regles-applicables.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "L'année 2027 comptera onze jours fériés légaux en France métropolitaine. Pour les employeurs comme pour les salariés, il est important de distinguer les règles applicables selon qu'il s'agit du 1er mai ou des autres jours fériés, car les conditions de repos et de rémunération ne sont pas identiques.",
+      "publishedAt": "2026-12-30T05:00:00+00:00",
+      "discoveredAt": "2026-12-30T07:59:19.234373+00:00",
+      "topics": [
+        "Rémunération"
+      ]
+    },
+    {
+      "title": "DUERP et PAPRIPACT : deux outils incontournables pour sécuriser la santé et la sécurité au travail",
+      "url": "https://www.legisocial.fr/actualites-sociales/8285-duerp-papripact-outils-incontournables-securiser-sante-securite-travail.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "La prévention des risques professionnels constitue l'une des obligations fondamentales de l'employeur. Pour répondre à cette exigence, le Code du travail impose la mise en place d'outils destinés à identifier les dangers, évaluer les risques et planifier les actions de prévention.",
+      "publishedAt": "2026-12-30T05:00:00+00:00",
+      "discoveredAt": "2026-12-30T07:59:19.234479+00:00",
+      "topics": []
+    },
+    {
+      "title": "Maîtrise du français : quelles responsabilités pour les employeurs à l'égard des salariés étrangers ?",
+      "url": "https://www.legisocial.fr/actualites-sociales/8284-maitrise-francais-quelles-responsabilites-employeurs-egard-salaries-etrangers.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "La maîtrise de la langue française constitue un enjeu majeur dans de nombreuses entreprises.",
+      "publishedAt": "2026-12-30T05:00:00+00:00",
+      "discoveredAt": "2026-12-30T07:59:19.234560+00:00",
+      "topics": []
+    },
     {
       "title": "Attestation France Travail : simplification des modalités de remise au salarié",
       "url": "https://entreprendre.service-public.gouv.fr/actualites/A19205",
@@ -8873,10 +8935,6 @@
     {
       "source": "Assurance Maladie",
       "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "Agirc-Arrco",
-      "error": "<urlopen error timed out>"
     }
   ]
 }
