@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T16:11:53.103684+00:00",
+  "generated_at": "2026-12-30T22:12:13.546452+00:00",
   "items": [
     {
       "title": "30 décembre 11h13 Le modèle de bulletin de paye transitoire peut être utilisé un an de plus, jusqu'au 1er janvier 2028 Social Paye Journal officiel",
@@ -8959,6 +8959,10 @@
     {
       "source": "Assurance Maladie",
       "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Agirc-Arrco",
+      "error": "<urlopen error timed out>"
     }
   ]
 }
