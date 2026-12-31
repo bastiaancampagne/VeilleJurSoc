@@ -1,6 +1,41 @@
 {
-  "generated_at": "2026-12-31T02:49:53.895022+00:00",
+  "generated_at": "2026-12-31T11:02:57.488357+00:00",
   "items": [
+    {
+      "title": "31 décembre 08h00 La loi sur le déblocage exceptionnel et l'attractivité de l'épargne salariale est publiée Social Paye Journal officiel",
+      "url": "https://www.revue-fiduciaire.com/actualite/article/la-loi-sur-le-deblocage-exceptionnel-et-l-attractivite-de-l-epargne-salariale-est-publiee",
+      "source": "RF Paye",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "La loi sur le renforcement de l'attractivité de l'épargne salariale et la mise en œuvre d'une procédure de déblocage exceptionnelle a",
+      "publishedAt": "2026-12-31T07:00:00+00:00",
+      "discoveredAt": "2026-12-31T11:02:54.932612+00:00",
+      "topics": []
+    },
+    {
+      "title": "Le BOSS publie les seuils de CSG pour 2027 sur les pensions de retraite et d’invalidité",
+      "url": "https://www.legisocial.fr/actualites-sociales/8312-boss-publie-seuils-csg-2027-pensions-retraite-invalidite.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Le BOSS a publié les nouveaux seuils d’assujettissement aux prélèvements sociaux sur les pensions de retraite et d’invalidité applicables au 1er janvier 2027. Les taux de CSG sur les indemnités journalières et les allocations de chômage restent à préciser.",
+      "publishedAt": "2026-12-31T05:00:00+00:00",
+      "discoveredAt": "2026-12-31T11:02:52.245616+00:00",
+      "topics": [
+        "IJSS",
+        "Cotisations"
+      ]
+    },
+    {
+      "title": "Rupture conventionnelle en 2027 : un coût toujours plus élevé pour les employeurs",
+      "url": "https://www.legisocial.fr/actualites-sociales/8287-rupture-conventionnelle-2027-cout-eleve-employeurs.html",
+      "source": "Légisocial",
+      "sourceKind": "EXPERT PAIE",
+      "summary": "Longtemps considérée comme un mode de rupture particulièrement attractif, la rupture conventionnelle voit son coût augmenter progressivement pour les entreprises.",
+      "publishedAt": "2026-12-31T05:00:00+00:00",
+      "discoveredAt": "2026-12-31T11:02:52.245873+00:00",
+      "topics": [
+        "Rupture"
+      ]
+    },
     {
       "title": "30 décembre 11h13 Le modèle de bulletin de paye transitoire peut être utilisé un an de plus, jusqu'au 1er janvier 2028 Social Paye Journal officiel",
       "url": "https://www.revue-fiduciaire.com/actualite/article/le-modele-de-bulletin-de-paye-transitoire-peut-etre-utilise-un-an-de-plus-jusqu-au-1er-janvier-2028",
@@ -8959,10 +8994,6 @@
     {
       "source": "Assurance Maladie",
       "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "Agirc-Arrco",
-      "error": "<urlopen error timed out>"
     }
   ]
 }
